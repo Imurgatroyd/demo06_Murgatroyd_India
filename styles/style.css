@@ -1,1 +1,93 @@
 
+/*
+* --------------------------------------------
+* Custom styles to override the default Bootstrap ones
+* --------------------------------------------
+*/
+
+/* New Color Palette:
+* Lightest (Text):         #f2fbf2      (text, contrast with dark)
+* Dark Green (Primary):    #005a00      
+* Light Green (Secondary): #72b372      (canvas background)
+* Reddish-Brown (Accent):  #b75858
+*/
+
+.bg-info {
+    background-color: #DAC4F7 !important; /* Light green for secondary backgrounds */
+}
+
+.navbar-light .navbar-brand, .navbar-light .navbar-nav .nav-link {
+    color: #62466B;            /* Dark green for brand name & nav links for visibility */
+}
+
+.btn-info {
+    color: #f2fbf2;            /* Lightest shade for text on info button for contrast */
+    background-color: #72b372; /* Light green for button background */
+    border-color: #005a00;     /* Dark green for button border */
+}
+
+.btn-primary {
+    color: #f2fbf2;            /* Lightest shade for text */
+    font-size: 150%;
+    background-color: #005a00; /* Dark green for primary button background */
+    border-color: #b75858;     /* Reddish-brown for border to use as accent */
+    border-width: thick;
+}
+
+body {
+    background-color: #f2fbf2; /* Lightest shade for body background to follow the 60% rule */
+}
+.navbar-brand{
+    font-family: 'Caveat', cursive; /*change the font name for what you have*/
+    font-size: 2.25rem;
+}
+
+.btn-secondary {
+    color: #f2fbf2; /* Lightest color for text */
+    background-color: #4A7C59; /* Dark green for the button background */
+    border-color: #AFF9C9; /* Light green for the button border */
+}
+.dropdown-menu {
+    background-color: #f2fbf2; 
+    border-color: #72b372;
+}
+
+.btn-secondary:hover, .btn-secondary:focus {
+    color: #AFF9C9; /* Lightest color remains for text */
+    background-color: #62466B; /* Light green for background on hover/focus */
+    border-color: #4A7C59; /* Dark green for border for emphasis */
+}
+
+.dropdown-item {
+    color: #4A7C59; /* Dark green for text color */
+}
+
+/* Style for dropdown item hover */
+.dropdown-item:hover, .dropdown-item:focus {
+    color: #AFF9C9; /* Lightest color for text on hover/focus */
+    background-color: #62466B; /* Light green for background on hover/focus */
+}
+/* Style for radio button labels when not selected */
+.btn-outline-primary {
+    color: #4A7C59; /* Dark green text color for contrast */
+    border-color: #72b372; /* Light green border color */
+}
+
+/* Style for radio button labels on hover or focus */
+.btn-outline-primary:hover, .btn-outline-primary:focus {
+    color: #AFF9C9; /* Lightest color for text */
+    background-color: #7BDFF2; /* Light green background */
+    border-color: #4A7C59; /* Dark green border for emphasis */
+}
+
+/* Style for the active (checked) radio button label */
+.btn-check:checked + .btn-outline-primary, .btn-check:active + .btn-outline-primary {
+    color: #AFF9C9; /* Lightest color for text */
+    background-color: #4A7C59; /* Dark green background for primary action */
+    border-color: #7BDFF2; /* Reddish-brown border to use as accent */
+}
+.btn-primary {
+    background-color: #4A7C59;
+    color: #AFF9C9;
+    border-color: #7BDFF2;
+}
